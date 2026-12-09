@@ -1,4 +1,13 @@
 <!-- ignore-task-list-start -->
+**Focus:**
+
+Briefly name the systems and components this PR touches and where the reviewer should focus. Add a compact Mermaid flowchart of the changed path and how those components interact. Use only relationships supported by the diff; if no interaction is supported, show the touched components as standalone nodes.
+
+```mermaid
+flowchart LR
+  A["Input or caller"] --> B["Changed component"] --> C["Output or next component"]
+```
+
 **Description:**
 
 Explain why the change is needed, how it works in the implementation, and why this approach was chosen (when there was a real choice). Also mention anything the diff does not show: deliberate omissions, rollout or deploy order, feature flags, risks, or what was not verified. Length follows the content: a complex change can take several paragraphs, a simple one a sentence. Do not restate what the diff already shows (added tests, moved or renamed files, new components, refactors).
