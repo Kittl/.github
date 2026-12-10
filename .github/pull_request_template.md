@@ -1,12 +1,7 @@
 <!-- ignore-task-list-start -->
 **Focus:**
 
-Briefly name the systems and components this PR touches and where the reviewer should focus. Add a compact Mermaid flowchart of the changed path and how those components interact. Use only relationships supported by the diff; if no interaction is supported, show the touched components as standalone nodes.
-
-```mermaid
-flowchart LR
-  A["Input or caller"] --> B["Changed component"] --> C["Output or next component"]
-```
+Briefly name the systems and components this PR touches and where the reviewer should focus. Add a compact Mermaid flowchart only when it makes the changed flow or interaction easier to understand. Omit it when it would be forced, redundant, or show only unrelated components or references, such as a list of packages affected by a dependency update. Use only relationships supported by the diff.
 
 **Description:**
 
