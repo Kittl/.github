@@ -1,4 +1,8 @@
 <!-- ignore-task-list-start -->
+**Focus:**
+
+Briefly name the systems and components this PR touches and where the reviewer should focus. Add a compact Mermaid flowchart only when it makes the changed flow or interaction easier to understand. Omit it when it would be forced, redundant, or show only unrelated components or references, such as a list of packages affected by a dependency update. Use only relationships supported by the diff.
+
 **Description:**
 
 Explain why the change is needed, how it works in the implementation, and why this approach was chosen (when there was a real choice). Also mention anything the diff does not show: deliberate omissions, rollout or deploy order, feature flags, risks, or what was not verified. Length follows the content: a complex change can take several paragraphs, a simple one a sentence. Do not restate what the diff already shows (added tests, moved or renamed files, new components, refactors).
